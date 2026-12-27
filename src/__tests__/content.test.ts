@@ -227,6 +227,8 @@ describe('searchLessons', () => {
     ['cowork', 'inside-claude'],
     ['dots', 'inside-chatgpt'],
     ['notebooklm', 'inside-gemini'],
+    ['nano banana', 'images'],
+    ['gemini agent', 'inside-gemini'],
     ['tools', 'what-are-tools'],
     ['complaint', 'customer-replies'],
     ['resume', 'job-hunting'],

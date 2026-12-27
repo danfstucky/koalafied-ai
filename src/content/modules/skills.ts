@@ -176,9 +176,9 @@ export const skills: Module = {
           title: 'Check you can use Skills',
           intro: 'This changes often, so look in your own app too.',
           items: [
-            { head: 'Claude', text: 'Free and paid plans. It needs the code execution setting switched on.' },
-            { head: 'ChatGPT', text: 'Officially for Business, Enterprise, Healthcare and Edu accounts. On personal plans you may see Skills only in some places.' },
-            { head: 'Gemini', text: 'Skills replaced Gems on personal accounts in late 2026. Work and school accounts are moving in 2027.' },
+            { head: 'Claude', text: 'Free and paid plans. You have to turn on one setting first, and the next screen shows you which.' },
+            { head: 'ChatGPT', text: 'For Business, Enterprise, Healthcare and Edu accounts. OpenAI doesn’t list personal plans yet, so you may not see Skills on yours.' },
+            { head: 'Gemini', text: 'For personal accounts, if you’re 18 or over. Skills replaced Gems there in late 2026. Work and school accounts are due to get them in 2027.' },
           ],
         },
         {
@@ -186,16 +186,16 @@ export const skills: Module = {
           title: 'The easy way: ask for it',
           intro: 'You describe the job and the AI writes the Skill. It’s easiest on a computer.',
           tools: {
-            claude: ['Open **Settings** and make sure **code execution** is on.', 'Start a chat: “Help me create a Skill for replying to customer reviews.”', 'Answer its questions and share an example.', 'Save the finished Skill, then find it under **Customize**, then **Skills**.'],
-            chatgpt: ['Open the **Skills** page and choose **Create with chat**, or just ask in a chat.', 'Describe the job and share an example.', 'Review what it wrote and save it.', '**No Skills on your plan?** Make a **Project** and paste your steps into its instructions. It does a similar job.'],
-            gemini: ['Go to **gemini.google.com** on a computer.', 'Ask: “Create a skill for replying to customer reviews.”', 'Or open **Skills** from the side menu and create one by hand.', 'Names use small letters and hyphens, like **review-replies**.'],
+            claude: ['Open **Settings**, then **Capabilities**, and turn on **Code execution and file creation**. It may be called **Create and edit files**.', 'Start a chat: “Help me create a Skill for replying to customer reviews.”', 'Answer its questions and share an example.', 'Choose **Save** when Claude shows you the finished Skill. You’ll find it later under **Plugins** in the side menu, or **Customize** on some accounts.'],
+            chatgpt: ['Open **Plugins** in the side menu, then the **Skills** tab. Choose **Add**, then **Create with chat**.', 'Describe the job and share an example.', 'Review what it wrote and save it.', '**No Skills on your plan?** Make a **Project** and paste your steps into its instructions. It does a similar job.'],
+            gemini: ['Go to **gemini.google.com** on a computer.', 'Ask: “Create a skill for replying to customer reviews.”', 'Or click **Customize** in the side menu, then **Skills**, then **Create** to write one by hand.', 'Names use small letters and hyphens, like **review-replies**.'],
           },
         },
         {
           kind: 'how',
           title: 'Now use it',
           tools: {
-            claude: ['Start a new chat and ask normally: “Reply to this review: …”', 'Claude opens the Skill when it fits.', 'If it doesn’t, name it: “Use my review-replies Skill.”'],
+            claude: ['Start a new chat and ask normally: “Reply to this review: …”', 'Claude opens the Skill when it fits.', 'If it doesn’t, name it: “Use my review-replies Skill.” You can also type **/** and pick it from the list.'],
             chatgpt: ['Start a new chat and ask normally.', 'Or type **@** and pick your Skill from the list.'],
             gemini: ['Start a new chat.', 'Type **/** or **@**, then the name of your skill.', 'Add your request and send.'],
           },

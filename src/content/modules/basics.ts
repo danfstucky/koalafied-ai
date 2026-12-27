@@ -74,9 +74,9 @@ export const basics: Module = {
           kind: 'list',
           title: 'A simple way to choose',
           items: [
-            { head: 'Gemini', text: 'Handy if you live in Gmail, Google Docs and Google Sheets, because it’s built into them on many plans.' },
-            { head: 'ChatGPT', text: 'A popular all-rounder, with picture making and an add-in for Excel and Google Sheets.' },
-            { head: 'Claude', text: 'A strong choice for writing, long documents and making your own Skills. Paid plans work inside Excel, Word, PowerPoint and Outlook.' },
+            { head: 'Gemini', text: 'Handy if you use Gmail, Google Docs and Google Sheets a lot. With a paid plan, it works inside all three.' },
+            { head: 'ChatGPT', text: 'A popular all-rounder that also makes pictures. It has add-ins for Excel, PowerPoint and Google Sheets, on free and paid plans.' },
+            { head: 'Claude', text: 'A strong choice for writing and long documents. With a paid plan, it works inside Excel, Word, PowerPoint and Outlook.' },
           ],
         },
         {
@@ -93,7 +93,7 @@ export const basics: Module = {
           kind: 'read',
           title: 'Two things before you sign up',
           body: [
-            '**Check the age rules.** Claude is for people aged 18 and over. ChatGPT and Gemini allow teenagers, with extra rules that can depend on your country and account.',
+            '**Check the age rules.** Claude is for people aged 18 and over. ChatGPT and Gemini start at 13, or older in some countries. ChatGPT asks for a parent’s permission until you’re 18, and Gemini keeps some features for adults.',
             '**Get the real app.** Search results and app stores contain copycats. Check the maker’s name: Anthropic, OpenAI or Google. Or type the address yourself: claude.ai, chatgpt.com or gemini.google.com.',
           ],
         },

@@ -23,9 +23,9 @@ export const further: Module = {
           kind: 'how',
           title: 'Set one up',
           tools: {
-            claude: ['Open **Projects** from the menu and create one.', 'Give it a name and add **instructions**.', 'Upload the files it should know about.', 'The free plan includes a small number of projects.'],
-            chatgpt: ['Choose **New project** from the side menu.', 'Give it a name and add **instructions**.', 'Add files, then start chats inside it.'],
-            gemini: ['Try **Gemini Notebook** (you may know it as NotebookLM).', 'Create a notebook and add your documents or links.', 'Ask questions. Answers are based on your sources.'],
+            claude: ['Open **Projects** from the side menu and choose **New project**.', 'Give it a name and add **instructions**.', 'Upload the files it should know about.', 'You can have up to five projects on the free plan.'],
+            chatgpt: ['Choose **New project** from the side menu.', 'Give it a name and add **instructions**.', 'Add files, then start chats inside it. The free plan allows five files in each project.'],
+            gemini: ['Gemini calls these **notebooks**. Open the menu and choose **New notebook** under **Notebooks**.', 'Give it a name, then choose **Add sources** to add your documents or links.', 'Ask questions. Answers are based on your sources.', 'Can’t see it? Use the separate **Gemini Notebook** website, which used to be called NotebookLM.'],
           },
         },
         {
@@ -57,16 +57,16 @@ export const further: Module = {
           kind: 'read',
           title: 'Memory between chats',
           art: 'memoryNotes',
-          body: ['Many assistants can remember things from one chat to the next, like your job, your kids’ allergies or how long you like your answers.', 'This is called **memory**. It saves you repeating yourself, but it’s worth knowing what’s in there.'],
+          body: ['All three assistants can remember things from one chat to the next, like your job, your kids’ allergies or how long you like your answers.', 'This is called **memory**. It saves you repeating yourself, but it’s worth knowing what’s in there.'],
         },
         {
           kind: 'how',
           title: 'See or change what’s saved',
           intro: 'Names and places can differ a little between accounts.',
           tools: {
-            claude: ['Open **Settings**, then **Your Claude**. In the older layout, choose **Memory**.', 'Read what’s saved, and edit or delete anything you like.', 'Turn memory off there if you don’t want it.'],
+            claude: ['Open **Settings**, then **Your Claude**. In the older layout, choose **Memory**.', 'Choose **Open** next to **Claude’s memory** to read, edit or delete what’s saved.', 'To stop it, turn off **Generate memory from chats**.'],
             chatgpt: ['Open **Settings**, then **Personalization**, then **Memory**.', 'Read what’s saved, and correct or delete anything you like.', 'Turn memory off there if you don’t want it.'],
-            gemini: ['Open **Settings**, then **Personal Intelligence**.', 'Turn **Memory** on or off.', 'To remove something, delete the chat it came from too.'],
+            gemini: ['Open **Settings**, then **Personal Intelligence**. You need a personal account, and to be 18 or over.', 'Turn **Memory** on or off.', 'To see what’s saved, ask: “What do you know about me?”', 'To remove something, delete every chat that mentions it.'],
           },
         },
         {
@@ -110,9 +110,9 @@ export const further: Module = {
           kind: 'how',
           title: 'Where to find it',
           tools: {
-            claude: ['Start a new chat.', 'Open the **+** menu and choose **Research**. It needs a paid plan.', 'Web search is available on the free plan too.'],
-            chatgpt: ['Start a new chat.', 'Open the **+** menu and choose **Deep research**.', 'How many you can run depends on your plan.'],
-            gemini: ['Start a new chat.', 'Click **Add files** and choose **Deep Research**.', 'Look over its plan, then start.'],
+            claude: ['Start a new chat.', 'Open the **+** menu and choose **Research**. It needs a paid plan.', 'On the free plan, ask Claude to search the web instead.'],
+            chatgpt: ['Start a new chat.', 'Open the **+** menu and choose **Deep research**.', 'The free plan includes a small amount. Paid plans include more.'],
+            gemini: ['Start a new chat.', 'Click **Add files** (the **+** button) and choose **Deep Research**. You have to be 18 or over.', 'Look over its plan, then choose **Start research**.'],
           },
         },
         {
@@ -161,9 +161,9 @@ export const further: Module = {
           kind: 'how',
           title: 'Where to make them',
           tools: {
-            claude: ['Claude is best at **diagrams, charts and simple graphics**.', 'Ask: “Draw a simple diagram of the water cycle.”', 'For photo-like pictures, use ChatGPT or Gemini.'],
+            claude: ['Claude makes **diagrams, charts and simple graphics**. It doesn’t make photos or paintings.', 'Ask: “Draw a simple diagram of the water cycle.”', 'For a picture that looks like a photo or a painting, use ChatGPT or Gemini.'],
             chatgpt: ['In a chat, ask: “Create an image of…”', 'Reply with changes: “Make the coat yellow.”', 'You can also add a photo and ask for edits.'],
-            gemini: ['In a chat, ask: “Create an image of…”', 'Reply with changes: “Move the dog to the left.”', 'You can also add a photo and ask for edits.'],
+            gemini: ['In a chat, ask: “Create an image of…” Google calls its picture maker **Nano Banana**.', 'Reply with changes: “Move the dog to the left.”', 'If you’re 18 or over, you can also add a photo and ask for edits.'],
           },
         },
         {

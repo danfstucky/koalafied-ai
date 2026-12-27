@@ -41,14 +41,17 @@ export const features: Module = {
           title: 'For making things',
           items: [
             { head: 'Artifacts', text: 'Documents, charts and small apps that open beside your chat. Free.' },
-            { head: 'Claude Design', text: 'Makes one-page handouts, screen designs and other visuals. You change them by chatting. Free.' },
+            { head: 'Claude Docs, Slides and Sheets', text: 'Documents, slide decks and spreadsheets made inside Claude. Ask for one in a chat. Free.' },
+            { head: 'Claude Whiteboards', text: 'A board where Claude sketches out ideas with shapes and arrows. It’s new, so you may not see it yet. Free, but sharing a board needs a paid plan.' },
+            { head: 'Claude Design', text: 'Makes one-page handouts, screen designs and other visuals. Ask for a design in a normal chat, then say what to change. Free.' },
             { head: 'Claude in Microsoft 365', text: 'Puts Claude inside Excel, Word, PowerPoint and Outlook. It needs a paid plan.' },
+            { head: 'Claude for Google Workspace', text: 'Puts Claude inside Google Docs, Sheets and Slides. It’s still being tested, and it needs a paid plan.' },
           ],
         },
         {
           kind: 'list',
           title: 'For teaching it and connecting it',
-          intro: 'All three are under **Customize** in the side menu, and you can use them on the free plan.',
+          intro: 'All three are under **Plugins** in the side menu, or **Customize** on some accounts. You can use them on the free plan.',
           items: [
             { head: 'Skills', text: 'Saved instructions for a job you do often.' },
             { head: 'Connectors', text: 'Let Claude use your other apps, like Gmail or Google Drive.' },
@@ -136,6 +139,7 @@ export const features: Module = {
           title: 'For making things',
           items: [
             { head: 'Pictures', text: 'Makes a picture from your description, or changes a photo you add. The free plan has a limit.' },
+            { head: 'ChatGPT in Excel, PowerPoint and Google Sheets', text: 'Puts ChatGPT inside those apps. You install it as an add-in. Free, with limits.' },
             { head: 'Sites', text: 'Makes a small website or app and puts it online. It needs a paid plan such as Plus.' },
             { head: 'Codex', text: 'Builds and changes apps, websites and other files on your computer. Every plan includes some use.' },
           ],
@@ -163,7 +167,7 @@ export const features: Module = {
           title: 'Old names you may still see',
           intro: 'Older articles and videos mention features that have changed.',
           items: [
-            { head: 'Custom GPTs', text: 'Helpers that people set up for one job. OpenAI began retiring them in December 2026, and suggests plugins or projects instead.' },
+            { head: 'Custom GPTs', text: 'Helpers that people set up for one job. OpenAI retired them in December 2026, though a few workplaces have until February 2027. It suggests plugins or projects instead.' },
             { head: 'Agent mode', text: 'This has gone. Ask for the job in a normal chat.' },
             { head: 'The Work tab', text: 'This is moving into the main chat. Some accounts still have it.' },
           ],
@@ -210,8 +214,8 @@ export const features: Module = {
           title: 'For everyday chats',
           items: [
             { head: 'Gemini Notebook', text: 'Answers questions from documents and links you give it. You may know it as NotebookLM. Free, with limits.' },
-            { head: 'Memory', text: 'Carries facts about you from one chat to the next. Free.' },
-            { head: 'Deep Research', text: 'Reads lots of web pages and writes a report with links. Free, with limits.' },
+            { head: 'Memory', text: 'Carries facts about you from one chat to the next. Free, if you’re 18 or over.' },
+            { head: 'Deep Research', text: 'Reads lots of web pages and writes a report with links. Free, with limits, if you’re 18 or over.' },
             { head: 'Gemini Live', text: 'Talk out loud, or show it something with your camera. It’s free in the phone app. The newest version can also do tasks for you, but it isn’t in the UK or most of Europe yet.' },
           ],
         },
@@ -220,7 +224,7 @@ export const features: Module = {
           title: 'For making things',
           items: [
             { head: 'Canvas', text: 'A panel beside the chat for documents, slides and small apps. Free.' },
-            { head: 'Pictures', text: 'Makes a picture from your description, or changes a photo you add. Free, with limits.' },
+            { head: 'Pictures', text: 'Makes a picture from your description, or changes a photo you add. Google calls this **Nano Banana**. Free, with limits. You have to be 18 or over to change photos.' },
             { head: 'Videos', text: 'Makes clips a few seconds long. It needs a paid plan.' },
             { head: 'Antigravity', text: 'Builds and changes apps, websites and other files on your computer. There’s a free plan with a limit.' },
           ],
@@ -229,18 +233,19 @@ export const features: Module = {
           kind: 'list',
           title: 'For teaching it and connecting it',
           items: [
-            { head: 'Skills', text: 'Saved instructions for a job you do often. They replaced **Gems** on personal accounts. Free.' },
+            { head: 'Skills', text: 'Saved instructions for a job you do often. They replaced **Gems** on personal accounts. Free, if you’re 18 or over.' },
             { head: 'Connected apps', text: 'Let Gemini use your other apps, like Google Calendar or Drive. Free.' },
-            { head: 'Gemini in Gmail, Docs and Sheets', text: 'Helps you write and summarize without leaving the page. Most of it needs a paid plan.' },
+            { head: 'Gemini in Gmail, Docs and Sheets', text: 'Helps you write and summarize without leaving the page. **Help me write** in Gmail is free. Most of the rest needs a paid plan.' },
           ],
         },
         {
           kind: 'list',
           title: 'For handing over a job',
-          intro: 'Neither is available in the UK or most of Europe yet.',
+          intro: 'None of these are available in the UK or most of Europe yet.',
           items: [
+            { head: 'Agent', text: 'One ongoing chat that takes on jobs, sends you a morning summary and points out anything urgent. Free, with limits, if you’re 18 or over. So far it’s only in the US, Canada, Australia and South Korea.' },
             { head: 'Tasks', text: 'Gemini works on a job in the background and tells you when it’s done. Free, with limits.' },
-            { head: 'Scheduled tasks', text: 'The same thing, at a time you choose. Without a paid plan, they run once a day at most.' },
+            { head: 'Scheduled tasks', text: 'The same thing, on a schedule. They run once a day at most, unless you have Google AI Pro or Ultra.' },
           ],
         },
         {

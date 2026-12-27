@@ -33,7 +33,7 @@ export const spreadsheets: Module = {
             { who: 'you', text: 'Column A is region, column B is sale amount, rows 2 to 200. Add up sales for “West” only.' },
             { who: 'ai', text: '=SUMIF(A2:A200, "West", B2:B200)\n\nIt looks for “West” in column A and adds the matching amounts from column B.' },
             { who: 'you', text: 'It says #VALUE!' },
-            { who: 'ai', text: 'That often means the ranges don’t match or a cell already holds an error. Check that both ranges end at row 200, and look for error messages in column B.' },
+            { who: 'ai', text: 'That usually means one of the amounts it’s adding already has an error. Look down column B for a cell that says #VALUE!, and fix that one first.' },
           ],
           note: 'When something breaks, paste the error back in. It’s the fastest fix.',
         },
@@ -80,7 +80,7 @@ export const spreadsheets: Module = {
           tools: {
             claude: ['Add **Claude for Excel** from Microsoft’s add-in store. It needs a paid Claude plan.', 'Open it from the Excel ribbon and sign in.', 'Ask about your sheet in plain English.', 'Review each change it makes.'],
             chatgpt: ['Add **ChatGPT for Excel** from Microsoft’s store, or the **Google Sheets** version from the Google Workspace Marketplace.', 'It’s offered on free and paid plans, with limits.', 'Open the side panel and describe what you want.'],
-            gemini: ['In **Google Sheets**, click the **Gemini** button.', 'You need a paid Google AI plan, or a work account that includes it.', 'Ask for a formula, table, chart or summary.'],
+            gemini: ['In **Google Sheets**, click **Ask Gemini** at the top right.', 'You need Google AI Pro or Ultra, or a work account that includes it.', 'Ask for a formula, table, chart or summary.', 'On the free plan, add your spreadsheet to a Gemini chat instead.'],
           },
           note: 'On a work computer, your IT team may need to approve add-ins.',
         },

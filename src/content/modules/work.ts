@@ -69,10 +69,10 @@ export const work: Module = {
         {
           kind: 'list',
           title: 'Which Copilot do you have?',
-          intro: 'The names are confusing, and they changed in 2026. Your IT team can tell you which one is yours.',
+          intro: 'The names are confusing, and Microsoft has changed them more than once. Your IT team can tell you which one is yours.',
           items: [
-            { head: 'Copilot Chat', text: 'Comes with many work accounts. It knows the web, plus files you add and what you have open in Outlook or Teams.' },
-            { head: 'Copilot with a paid license', text: 'Your employer pays extra. It can also search the work emails, meetings, chats and files you have access to.' },
+            { head: 'Copilot Chat', text: 'Comes with many work accounts, and may be labeled **Basic**. It knows the web, files you add, and what you have open in Outlook or Teams.' },
+            { head: 'Copilot with a paid license', text: 'Your employer pays extra, and it may be labeled **Premium**. It can also search all the work emails, meetings, chats and files you have access to.' },
             { head: 'Copilot on a personal account', text: 'For life at home. Keep work files out of it.' },
           ],
         },
@@ -96,7 +96,7 @@ export const work: Module = {
           title: 'Point it at your work',
           weak: 'Catch me up on the Henderson order.',
           better: 'Look through my emails and Teams chats from the last two weeks about the Henderson order. List what was agreed, what’s still open and who is waiting on me. Link to the message each one came from.',
-          why: 'This one needs the paid license, because it searches your messages. With Copilot Chat, open the email or add the file first, then ask about that.',
+          why: 'This one needs the paid license, because it searches your email and Teams chats together. With Copilot Chat, open the email or add the file first, then ask about that.',
         },
         {
           kind: 'list',
@@ -155,8 +155,8 @@ export const work: Module = {
           intro: 'Copying and pasting always works. These can save you that step.',
           tools: {
             claude: ['Paid plans can add **Claude for Outlook**.', 'At work, your IT team may need to switch it on.', 'Open an email, open Claude, and ask for a summary or a draft.', 'Read the draft, then send it yourself.'],
-            chatgpt: ['Copy the email into a ChatGPT chat, without private details.', 'Ask for a summary or reply.', 'If your plan allows it, you can **connect your email** in settings so ChatGPT can find messages for you.'],
-            gemini: ['In **Gmail**, look for the **Gemini** star button or **Help me write**.', 'You need a paid Google AI plan, or a work account that includes it.', 'Describe the email you want, then edit the draft before sending.'],
+            chatgpt: ['Copy the email into a ChatGPT chat, without private details.', 'Ask for a summary or reply.', 'To let ChatGPT find messages for you, open **Settings**, then **Plugins**, and look for your email app. Which apps you can connect depends on your plan.'],
+            gemini: ['In **Gmail**, start a new email or a reply and choose **Help me write**. It’s free for personal accounts.', 'Describe the email you want, then edit the draft before sending.', 'To ask questions about your email, click **Ask Gemini** at the top right. That needs a paid Google AI plan, or a work account that includes it.'],
           },
           note: 'What you see depends on your plan, country and employer.',
         },
@@ -289,8 +289,8 @@ export const work: Module = {
           title: 'Making the slides',
           tools: {
             claude: ['Ask Claude to **create a PowerPoint file** from your outline.', 'Or use **Claude for PowerPoint** on a paid plan to work inside your own template.', 'Open the result and check every slide.'],
-            chatgpt: ['Ask ChatGPT to **create a presentation** from your outline.', 'Or look for **ChatGPT for PowerPoint** in Microsoft’s add-in store.', 'Open the result and check every slide.'],
-            gemini: ['In **Google Slides**, click the **Gemini** button.', 'Ask for a slide, an image or a summary.', 'You need a paid Google AI plan or a work account that includes it.'],
+            chatgpt: ['Ask ChatGPT to **create a presentation** from your outline.', 'Or add **ChatGPT for PowerPoint** from Microsoft’s add-in store. It’s on free and paid plans, with limits.', 'Open the result and check every slide.'],
+            gemini: ['In the Gemini app, click **Add files** (the **+** button), choose **Canvas** and ask for a presentation.', 'Choose **Export to Slides** to open it in Google Slides, then check every slide.', 'You can also click **Ask Gemini** inside Google Slides. That needs Google AI Pro or Ultra, or a work account that includes it.'],
           },
         },
         {

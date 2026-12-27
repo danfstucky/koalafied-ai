@@ -25,7 +25,7 @@ export const coding: Module = {
           tools: {
             claude: ['In a chat, ask: “Make an interactive chore chart.”', 'It opens beside the chat as an **artifact**, on free and paid plans.', 'Ask for changes, then share it if you want to.'],
             chatgpt: ['Ask: “Build a site with a chore chart.”', 'This uses **ChatGPT Sites**, which needs a paid plan such as Plus.', 'Look at the preview and ask for changes. New sites are private until you share them.'],
-            gemini: ['Start a new chat, click **Add files** and choose **Canvas**.', 'Ask: “Make an interactive chore chart.”', 'Try it in the panel and ask for changes.'],
+            gemini: ['Start a new chat, click **Add files** (the **+** button) and choose **Canvas**.', 'Ask: “Make an interactive chore chart.”', 'Try it in the panel and ask for changes.'],
           },
         },
         {
@@ -76,7 +76,7 @@ export const coding: Module = {
           title: 'The three main ones',
           tools: {
             claude: ['It’s called **Claude Code**, from Anthropic.', 'It’s in the **Code** tab of the Claude app on a computer.', 'You need a paid plan.'],
-            chatgpt: ['It’s called **Codex**, from OpenAI.', 'Choose **Codex** in the ChatGPT app on a computer.', 'It’s included with every plan, even Free. Paid plans let you use it more.'],
+            chatgpt: ['It’s called **Codex**, from OpenAI.', 'Choose **Codex** in the sidebar of the ChatGPT app on a computer.', 'It’s included with every plan, even Free. Paid plans let you use it more.'],
             gemini: ['It’s called **Antigravity**, from Google.', 'It’s a separate app for your computer.', 'There’s a free plan with a weekly limit. Paid Google AI plans let you use it more.'],
           },
           note: 'All three also work in a terminal, the window where you type commands. You don’t need it to get started.',
@@ -127,10 +127,10 @@ export const coding: Module = {
           title: 'Open it in your tool',
           tools: {
             claude: ['Install the **Claude** app on your computer and sign in.', 'Click the **Code** tab.', 'Under the message box, choose **Local**, then open your folder.', 'Set the permission mode to **Manual**, so it asks before each change.'],
-            chatgpt: ['Install the **ChatGPT** app on your computer and sign in.', 'Open your folder as a project.', 'Choose **Codex** from the menu that switches between ChatGPT and Codex.', 'Keep it on **Ask for approval**.'],
+            chatgpt: ['Install the **ChatGPT** app on your computer and sign in.', 'Choose **Codex** in the sidebar.', 'Open your folder.', 'Below the message box, set the permissions to **Ask for approval**. It may start on **Approve for me**, which asks you less.'],
             gemini: ['Install **Google Antigravity** and sign in with your Google account.', 'Click **New Project**, then **Add Folder**, and choose your folder.', 'If it asks for a mode, choose **Local mode**.', 'Keep permissions on **Request Review**.'],
           },
-          note: 'These apps change often. If a button has moved, ask the tool itself where to find it.',
+          note: 'With these settings, Claude Code asks before each change. Codex and Antigravity can change files inside your folder without asking, so an empty folder matters even more. If a button has moved, ask the tool where to find it.',
         },
         {
           kind: 'try',
@@ -144,7 +144,7 @@ export const coding: Module = {
           title: 'What you’ll see',
           items: [
             { head: 'A plan', text: 'Read it and say “go ahead”, or ask for changes.' },
-            { head: 'Requests for permission', text: 'It asks before it changes a file or runs a command. If one isn’t clear, ask “What does this do?”' },
+            { head: 'Requests for permission', text: 'It stops and asks before some steps. Claude Code asks the most. If a request isn’t clear, ask “What does this do?”' },
             { head: 'The changes', text: 'New lines are usually green and removed lines are red. This view is called a **diff**.' },
           ],
         },
@@ -161,7 +161,7 @@ export const coding: Module = {
           why: 'There’s nothing in it to damage, and the tool won’t read files it doesn’t need.',
         },
       ],
-      recap: ['Start in a new, empty folder.', 'Keep it asking before each change.', 'Ask, look at the result, then adjust.'],
+      recap: ['Start in a new, empty folder.', 'Choose the setting that asks you first.', 'Ask, look at the result, then adjust.'],
     },
     {
       id: 'coding-tool-ideas',
@@ -278,7 +278,7 @@ export const coding: Module = {
           intro: 'Each tool has a setting for this. The names differ, but the choices are similar.',
           items: [
             { head: 'Plan only', text: 'It looks around and suggests what to do. Good for a first look.' },
-            { head: 'Ask me', text: 'It checks with you before it does anything risky. Start here.' },
+            { head: 'Ask me', text: 'Start here. It checks with you before risky steps, though some tools can still change files inside your folder without asking.' },
             { head: 'Work alone', text: 'It asks you much less. Only use it when you have a backup.' },
             { head: 'No checks at all', text: 'Leave this one off. It’s meant for separate test computers.' },
           ],

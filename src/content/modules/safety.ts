@@ -119,11 +119,11 @@ export const safety: Module = {
           kind: 'how',
           title: 'Turn off training',
           tools: {
-            claude: ['Open **Settings**.', 'Choose **Privacy**.', 'Turn off the setting about helping **improve** Claude or its AI models.'],
-            chatgpt: ['Open **Settings**.', 'Choose **Data Controls**.', 'Turn off **Improve the model for everyone**.'],
-            gemini: ['Open the menu and find **Activity** or **Gemini History** in settings.', 'Turn off **Keep Activity** (the name may differ).', 'Your past chats may not be saved while it’s off.'],
+            claude: ['Open **Settings**.', 'Choose **Privacy**.', 'Turn off **Help improve our AI models**.'],
+            chatgpt: ['Open **Settings**.', 'Choose **Data controls**.', 'Turn off **Improve the model for everyone**.'],
+            gemini: ['On a computer, open **Settings**, then **Gemini History**. On a phone, open the menu and tap your profile picture first.', 'Choose **On** near the top, then **Turn off**. Some screens still call this setting **Keep Activity**.', 'While it’s off, new chats won’t show in your history. Memory, scheduled tasks and most connected apps stop working too.'],
           },
-          note: 'This affects new chats. It doesn’t undo training that has already happened.',
+          note: 'Turning it off can’t undo training that has already happened. Be careful with the thumbs up and thumbs down buttons too. Rating an answer can share that whole chat with the company, and it may be used for training.',
         },
         {
           kind: 'read',
@@ -131,14 +131,14 @@ export const safety: Module = {
           art: 'temporaryChat',
           body: [
             'For a one-off private topic, use a chat that stays out of your history. Claude calls it **Incognito**. ChatGPT and Gemini call it **Temporary chat**.',
-            'These aren’t used for training. They’re still kept for a short while for safety reasons, so the postcard rule still applies.',
+            'These aren’t used for training, but the company still keeps a copy for a while. It’s usually up to 30 days for Claude and ChatGPT, and about two months for Gemini. The postcard rule still applies.',
           ],
         },
         {
           kind: 'how',
           title: 'Start one',
           tools: {
-            claude: ['Start a **new chat**.', 'Look for the **ghost icon** near the top.', 'Tap it. The screen shows you’re incognito.'],
+            claude: ['Start a **new chat**.', 'Look for the **ghost icon** at the top right.', 'Tap it. The screen will say **Incognito chat**.'],
             chatgpt: ['Start a **new chat**.', 'Look for **Temporary** near the top.', 'Tap it, then chat as usual.'],
             gemini: ['Open the **menu**.', 'Look for the **Temporary chat** icon beside New chat.', 'Tap it, then chat as usual.'],
           },
@@ -148,7 +148,7 @@ export const safety: Module = {
           question: 'A temporary chat means…',
           options: ['It’s safe to paste your bank PIN', 'It stays out of your history and out of training', 'Nothing is ever sent to the company'],
           answer: 1,
-          why: 'Your words still go to the company and are kept for a short time.',
+          why: 'Your words still go to the company, and it can keep them for weeks.',
         },
       ],
       recap: ['Turn off training in settings if you prefer.', 'Use Incognito or Temporary chat for one-off topics.', 'Neither one makes a PIN safe to share.'],
@@ -235,7 +235,7 @@ export const safety: Module = {
           kind: 'read',
           title: 'When to get help right away',
           body: [
-            'For chest pain, trouble breathing, or thoughts of harming yourself, contact your local emergency number or a crisis line right away.',
+            'For chest pain, trouble breathing, or thoughts of harming yourself, contact your local emergency number or a crisis line right away. In the US, that’s **911** for an emergency and **988** for a crisis.',
             'Don’t start, stop or change medicine because of something an AI said.',
           ],
         },

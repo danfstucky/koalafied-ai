@@ -75,8 +75,8 @@ export const connect: Module = {
           title: 'Add an MCP server',
           intro: 'Use a computer, and copy the address from the app’s own website.',
           tools: {
-            claude: ['Open the **Connectors** page.', 'Choose **Add**, then **Add custom connector**.', 'Paste the address and sign in if it asks.', 'The free plan allows one custom connector.'],
-            chatgpt: ['Open **Plugins** and select the **plus** button.', 'Choose **Add custom MCP server** and paste the address.', 'Read the warning before you agree.', 'It’s mainly for Business, Enterprise and Edu accounts, so you may not see it.'],
+            claude: ['Go to **claude.ai/customize/connectors**.', 'Choose **Add**, then **Add custom connector**.', 'Paste the address, choose **Continue**, and sign in if it asks.', 'The free plan allows one custom connector.'],
+            chatgpt: ['Go to **chatgpt.com**, open **Plugins** and select the **plus** button.', 'Choose **Add custom MCP server** and paste the address.', 'Read the warning before you agree.', 'It’s for Business, Enterprise and Edu accounts, and an admin may have to add it for you.'],
             gemini: ['Go to **gemini.google.com** and open **Settings**, then **Connected Apps**.', 'Under **Custom apps**, paste the address and follow the steps.', 'For now you need to be 18 or over, in the US, and using a personal account.'],
           },
           note: 'On a Claude Team or Enterprise plan, an owner has to add it first.',

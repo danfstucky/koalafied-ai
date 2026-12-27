@@ -44,7 +44,7 @@ export const asking: Module = {
           title: 'You don’t need all four every time',
           body: [
             '“What is the capital of Peru?” is already perfect.',
-            'Use the recipe when you want something **written, planned or decided**. If you only add one part, add background. It helps the most.',
+            'Use the four parts when you want something **written, planned or decided**. If you only add one part, add background. It helps the most.',
           ],
         },
         {
@@ -122,7 +122,7 @@ export const asking: Module = {
           kind: 'read',
           title: 'The first answer is a draft',
           art: 'draft',
-          body: ['People who get the most from AI rarely stop at the first reply. They steer it, the way you’d with a hairdresser: “a bit shorter at the back”.'],
+          body: ['People who get the most from AI rarely stop at the first reply. They ask for changes, the way you would with a hairdresser: “a bit shorter at the back”.'],
         },
         {
           kind: 'list',
@@ -202,9 +202,9 @@ export const asking: Module = {
           kind: 'how',
           title: 'Where to find it',
           tools: {
-            claude: ['Tap the **+** by the message box.', 'Choose a photo, the camera, or a file.', 'Type your question and send.', 'To talk instead, look for the **microphone or sound wave** button.'],
-            chatgpt: ['Tap the **+** by the message box.', 'Choose a photo, the camera, or a file.', 'Type your question and send.', 'To talk instead, look for the **microphone or voice** button.'],
-            gemini: ['Tap the **+** by the message box.', 'Choose a photo, the camera, or a file.', 'Type your question and send.', 'To talk instead, tap the **microphone** or the **Live** button.'],
+            claude: ['Tap the **+** by the message box.', 'Choose a photo, the camera, or a file.', 'Type your question and send.', 'To talk instead, tap the **sound wave** button. The **microphone** only turns your speech into typed words.'],
+            chatgpt: ['Tap the **+** by the message box.', 'Choose a photo, the camera, or a file.', 'Type your question and send.', 'To talk instead, tap the **voice** button. The **microphone** only turns your speech into typed words.'],
+            gemini: ['Tap **Add files** (the **+** button) by the message box.', 'Choose a photo, the camera, or a file.', 'Type your question and send.', 'To talk instead, tap **Live** in the phone app. The **microphone** only turns your speech into typed words.'],
           },
         },
         {

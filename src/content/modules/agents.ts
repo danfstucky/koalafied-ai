@@ -78,8 +78,8 @@ export const agents: Module = {
           title: 'Where to find the tools',
           tools: {
             claude: ['Click **+** by the message box to see what you can add, such as **Web search** or **Research**.', 'If there’s no web search switch, Claude searches when it helps. You can still ask it to.', 'To let it make files, look in **Settings**, then **Capabilities**.'],
-            chatgpt: ['Click **+** in the message box and choose a tool, such as **Web search**.', 'You can also type **/** to see a list.', 'For a picture, just describe it.'],
-            gemini: ['Click the **Add files** button below the message box.', 'Choose a tool, such as **Canvas** or **Deep Research**.', 'What you see depends on your plan and your device.'],
+            chatgpt: ['Click **+** in the message box and choose a tool, such as **Web search**.', 'You can also type **@** and pick one.', 'For a picture, just describe it.'],
+            gemini: ['Click **Add files** (the **+** button) by the message box.', 'Choose a tool, such as **Canvas** or **Deep Research**.', 'What you see depends on your plan and your device.'],
           },
           note: 'On a work account, your employer may have turned some tools off.',
         },
@@ -125,13 +125,23 @@ export const agents: Module = {
       id: 'connected-apps',
       title: 'Connect your apps',
       summary: 'Let it look in your calendar, files or email.',
-      minutes: 4,
+      minutes: 5,
       steps: [
         {
           kind: 'read',
           title: 'From “paste it in” to “go and look”',
           art: 'connectedApps',
           body: ['You can give an assistant permission to use other apps, like your calendar or cloud files. Then you can ask, “When am I free next week?”', 'Claude calls these **connectors**. ChatGPT puts them in **plugins**. Gemini calls them **connected apps**.'],
+        },
+        {
+          kind: 'how',
+          title: 'Where to connect one',
+          tools: {
+            claude: ['Click **+** by the message box, choose **Connectors**, then add a new one. Some accounts show **Plugins** instead.', 'Pick the app and read what Claude will be able to do.', 'Click **Connect** and sign in to that app.'],
+            chatgpt: ['Open **Settings**, then **Plugins**.', 'Pick the app, or the plugin that includes it, and choose **Install plugin**.', 'Choose **Connect** if it asks, and sign in to that app.'],
+            gemini: ['Go to **gemini.google.com** and open **Settings**, then **Connected Apps**.', 'If it isn’t there, look under **Personal Intelligence**.', 'Turn on the apps you want, and sign in if it asks.'],
+          },
+          note: 'On a work account, your employer may need to allow an app first.',
         },
         {
           kind: 'list',
@@ -176,8 +186,8 @@ export const agents: Module = {
           title: 'What each company offers',
           tools: {
             claude: ['**Claude Cowork** takes on multi-step jobs using files and apps you choose. It needs a paid plan.', 'On many accounts it’s part of normal chat now, so just describe the job.', 'If you see separate **Chat** and **Cowork** choices by the message box, choose **Cowork**.'],
-            chatgpt: ['ChatGPT can take on multi-step jobs in a normal chat. On some accounts this is a separate **Work** tab.', 'It replaced “agent mode”.', 'What it can do depends on your plan.'],
-            gemini: ['Click **Task** below the text box and describe the job.', 'You need a personal Google account, and to be 18 or over.', 'It isn’t available in the UK or most of Europe yet.'],
+            chatgpt: ['Describe the job in a normal chat. It needs a paid plan.', 'If you see a separate **Work** tab, use that instead. OpenAI is moving it into the main chat.', 'Older guides may mention “agent mode”. That’s gone, and this replaced it.'],
+            gemini: ['Click **Task** below the text box and describe the job.', 'You need a personal Google account, and to be 18 or over.', 'It isn’t available in some countries yet, including the UK and most of Europe.'],
           },
           note: 'This is the fastest-changing part of AI. Expect names and buttons to move.',
         },
@@ -339,10 +349,10 @@ export const agents: Module = {
           intro: 'Run the job once by hand first, so you know it works.',
           tools: {
             claude: ['In a chat, describe the job and say how often it should run. It needs a paid plan.', 'If Claude asks you to confirm, choose **Schedule**.', 'Open **Scheduled** in the sidebar to see or change your tasks. You can also add one there with **New task**.'],
-            chatgpt: ['Ask in a chat: “Every weekday at 7, send me…”', 'Open **Scheduled** to see, pause or change your tasks.', 'On the free plan, you pick a part of the day, like morning, instead of an exact time.'],
-            gemini: ['Click **Task** below the text box.', 'Describe the job and say when it should run.', 'Open **Scheduled** to manage it. Without a paid plan, tasks run once a day at most.'],
+            chatgpt: ['Ask in a chat: “Every weekday at 7, send me…”', 'Open **Scheduled** to see, pause or change your tasks.', 'The free plan allows three tasks, once a day at most. You pick a part of the day, like morning, instead of an exact time.'],
+            gemini: ['Click **Task** below the text box.', 'Describe the job and say when it should run.', 'Open **Scheduled** to manage it.', 'Unless you have Google AI Pro or Ultra, tasks run once a day at most. You pick a part of the day, like evening, instead of an exact time.'],
           },
-          note: 'Gemini tasks need a personal Google account and aren’t available in some countries, including the UK and most of Europe.',
+          note: 'For Gemini tasks, you need a personal Google account and to be 18 or over. They aren’t available in some countries, including the UK and most of Europe.',
         },
         {
           kind: 'list',

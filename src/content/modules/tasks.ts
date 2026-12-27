@@ -34,7 +34,7 @@ export const tasks: Module = {
           intro: 'Part of a week for someone who runs a small clinic’s front desk.',
           items: [
             { head: 'Reminder messages', text: 'AI drafts one good version to reuse.' },
-            { head: 'Next month’s schedule', text: 'AI points out gaps and clashes. Names can be swapped for letters.' },
+            { head: 'Next month’s schedule', text: 'AI points out gaps and clashes. Staff names are swapped for letters first, for privacy.' },
             { head: 'An upset patient', text: 'AI helps them practice what to say. They make the call.' },
             { head: 'Checking people in', text: 'They keep doing this themselves.' },
           ],
@@ -80,7 +80,7 @@ export const tasks: Module = {
             { head: 'Shops and restaurants', text: 'Reply to reviews, write menu or product descriptions, plan staff schedules.' },
             { head: 'Customer service', text: 'Draft replies to common questions and turn long complaints into a short summary.' },
             { head: 'Sales', text: 'Prepare for a call, write a follow-up, practice answering objections.' },
-            { head: 'Hotels and events', text: 'Write guest information, plan the running order, translate a welcome note.' },
+            { head: 'Hotels and events', text: 'Write guest information, plan the order of events, translate a welcome note.' },
           ],
         },
         {
@@ -147,7 +147,7 @@ export const tasks: Module = {
           kind: 'compare',
           title: 'The difference it makes',
           weak: 'Write a reply to someone asking about parking.',
-          better: '[Job brief] Write a reply to a guest asking about parking. We have six free spaces, first come, first served. The street outside is free after 6 pm.',
+          better: '[Your job brief goes here]\n\nWrite a reply to a guest asking about parking. We have six free spaces, first come, first served. The street outside is free after 6 pm.',
           why: 'The brief takes care of the tone and the limits, so you only have to add the facts for this message.',
         },
         {
@@ -298,7 +298,7 @@ export const tasks: Module = {
           kind: 'list',
           title: 'Check the comparison',
           items: [
-            { head: 'Is it like for like?', text: 'One price may include tax or delivery and another may not.' },
+            { head: 'Do they all cover the same things?', text: 'One price may include tax or delivery and another may not.' },
             { head: 'Are the numbers right?', text: 'Compare each figure in the table with the original quote.' },
             { head: 'Is anything left out?', text: '“What else do people regret not asking about?”' },
           ],
