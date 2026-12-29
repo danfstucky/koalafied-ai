@@ -33,7 +33,8 @@ npm run check:content   # just the lesson checks: broken links, bad quiz answers
 | `src/components` | Shared UI, the koalas (`Koala.tsx`) and the lesson pictures (`Art.tsx`). |
 | `src/state` | Settings and progress, saved on the device. |
 | `src/theme` | Colors, fonts and spacing. |
-| `docs/PROGRESS.md` | What's done and what's next. |
+| `docs` | The privacy policy, published with GitHub Pages. Everything in this folder is public on the web. |
+| `PROGRESS.md` | What's done and what's next. |
 
 ## Keeping lessons current
 

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { Linking, StyleSheet, View } from 'react-native';
 
 import { announce } from '@/components/announce';
 import { Page } from '@/components/Page';
@@ -8,6 +8,7 @@ import { FACTS_CHECKED } from '@/content/types';
 import { TEXT_SIZES, useProgress, useSettings } from '@/state/store';
 import { space } from '@/theme';
 
+const PRIVACY_URL = 'https://danfstucky.github.io/koalafied-ai/privacy';
 const CONFIRM = 'Clear every finished lesson, your quiz result and your koala’s outfit? You can’t undo this.';
 
 export default function Settings() {
@@ -78,6 +79,7 @@ export default function Settings() {
           Koalafied AI is independent. It is not made or endorsed by Anthropic, Google, Microsoft or OpenAI. Claude, Copilot, Gemini, ChatGPT and other product names belong to their owners.
         </Txt>
         <Txt color="inkSoft">Product steps were last checked in {FACTS_CHECKED}. Lessons are for general learning, not medical, legal or financial advice.</Txt>
+        <Button kind="quiet" icon="open" label="Privacy policy" onPress={() => Linking.openURL(PRIVACY_URL).catch(() => {})} />
       </View>
     </Page>
   );
