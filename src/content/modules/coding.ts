@@ -137,7 +137,7 @@ export const coding: Module = {
           title: 'Ask for a simple page',
           intro: 'A web page is a good first project because you can see the result right away.',
           prompt:
-            'I’m not a programmer. In this folder, make a one-page website for [a neighborhood book club]. Include a title, the next meeting date, a list of three books and a big, readable font. Keep it to one file. Tell me your plan in plain English first. When it’s ready, tell me how to open it.',
+            'I’m not a programmer. In this folder, make a one-page website for [a neighborhood book club]. Include a title, the next meeting date, a list of three books and a big, readable font. Keep it to one file. Tell me your plan first, without technical words. When it’s ready, tell me how to open it.',
         },
         {
           kind: 'list',
@@ -203,7 +203,7 @@ export const coding: Module = {
           title: 'Tidy a pile of files',
           intro: 'Copy the folder first, then open the copy in your coding tool.',
           prompt:
-            'This folder is a copy, so it’s safe to work on. I want to [rename / combine / convert / sort] these files like this: [describe the result]. I’m not a programmer, so explain your plan in plain English. Test it on five files and show me the result before you do the rest. Don’t delete anything. At the end, tell me how many files you changed and which ones you skipped.',
+            'This folder is a copy, so it’s safe to work on. I want to [rename / combine / convert / sort] these files like this: [describe the result]. I’m not a programmer, so explain your plan simply. Test it on five files and show me the result before you do the rest. Don’t delete anything. At the end, tell me how many files you changed and which ones you skipped.',
         },
         {
           kind: 'quiz',
@@ -249,7 +249,7 @@ export const coding: Module = {
           title: 'Have it write the note',
           intro: 'Keep it under a page. Long instructions are easier to miss.',
           prompt:
-            'Look through this project and write a short instructions file for yourself, using the file name your tool expects. Include what the project is, how to run it, how to check that it works, and these rules: explain things in plain English, ask before adding anything new, never delete files without asking. Show it to me before you save it.',
+            'Look through this project and write a short instructions file for yourself, using the file name your tool expects. Include what the project is, how to run it, how to check that it works, and these rules: explain things without jargon, ask before adding anything new, never delete files without asking. Show it to me before you save it.',
         },
         {
           kind: 'read',
@@ -309,14 +309,14 @@ export const coding: Module = {
           title: 'Ask for a safety check',
           intro: 'This catches common mistakes. It doesn’t replace a developer.',
           prompt:
-            'Review this project before I share it. Don’t change anything. Look for passwords or keys in the files, private information, pages anyone could open that they shouldn’t, and anything that could delete data. List what you find in plain English, most serious first, and tell me what a developer should check.',
+            'Review this project before I share it. Don’t change anything. Look for passwords or keys in the files, private information, pages anyone could open that they shouldn’t, and anything that could delete data. List what you find in everyday words, most serious first, and tell me what a developer should check.',
         },
         {
           kind: 'quiz',
           question: 'Your coding tool asks to run a command you don’t understand. What should you do?',
           options: ['Approve it, since it probably knows best', 'Ask what it does and what could go wrong', 'Switch off the permission questions'],
           answer: 1,
-          why: 'It can explain any command in plain English. If you’re still unsure, say no and ask for another way.',
+          why: 'It can explain what any command does. If you’re still unsure, say no and ask for another way.',
         },
       ],
       recap: ['Keep it asking until you know the tool well.', 'Use save points and a separate backup.', 'Get a developer to check logins, payments and private data.'],

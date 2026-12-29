@@ -106,12 +106,12 @@ export const everyday: Module = {
     {
       id: 'paperwork',
       title: 'Make sense of paperwork',
-      summary: 'Bills, leases and letters in plain English.',
+      summary: 'Understand bills, leases and letters.',
       minutes: 3,
       steps: [
         {
           kind: 'read',
-          title: 'Your plain-English translator',
+          title: 'A translator for official letters',
           art: 'plainEnglish',
           body: ['Insurance letters, leases and benefit forms are hard on purpose, or it feels that way. AI can turn them into words you’d use yourself.', 'First, cover your name, address and any account numbers.'],
         },
@@ -131,7 +131,7 @@ export const everyday: Module = {
           title: 'Ask these four questions',
           intro: 'This works on almost any confusing letter.',
           prompt:
-            'I will paste a letter. In plain English, tell me:\n1. What is this about?\n2. What do I have to do, and by when?\n3. What happens if I do nothing?\n4. What is unclear, and who should I ask?\nQuote the exact sentence for any deadline or amount.',
+            'I will paste a letter. In everyday words, tell me:\n1. What is this about?\n2. What do I have to do, and by when?\n3. What happens if I do nothing?\n4. What is unclear, and who should I ask?\nQuote the exact sentence for any deadline or amount.',
         },
         {
           kind: 'read',

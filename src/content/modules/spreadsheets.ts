@@ -78,7 +78,7 @@ export const spreadsheets: Module = {
           kind: 'how',
           title: 'Use AI inside your spreadsheet',
           tools: {
-            claude: ['Add **Claude for Excel** from Microsoft’s add-in store. It needs a paid Claude plan.', 'Open it from the Excel ribbon and sign in.', 'Ask about your sheet in plain English.', 'Review each change it makes.'],
+            claude: ['Add **Claude for Excel** from Microsoft’s add-in store. It needs a paid Claude plan.', 'Open it from the Excel ribbon and sign in.', 'Ask about your sheet in your own words.', 'Review each change it makes.'],
             chatgpt: ['Add **ChatGPT for Excel** from Microsoft’s store, or the **Google Sheets** version from the Google Workspace Marketplace.', 'It’s offered on free and paid plans, with limits.', 'Open the side panel and describe what you want.'],
             gemini: ['In **Google Sheets**, click **Ask Gemini** at the top right.', 'You need Google AI Pro or Ultra, or a work account that includes it.', 'Ask for a formula, table, chart or summary.', 'On the free plan, add your spreadsheet to a Gemini chat instead.'],
           },

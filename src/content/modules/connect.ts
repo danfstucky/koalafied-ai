@@ -85,7 +85,7 @@ export const connect: Module = {
           kind: 'try',
           title: 'Test it with a question',
           intro: 'Start by asking what it can do before you ask it to change anything.',
-          prompt: 'What can you do with the [app name] connection? List what you can look up and what you can change, in plain English. Then show me one example that only looks something up. Don’t change anything.',
+          prompt: 'What can you do with the [app name] connection? List what you can look up and what you can change. Then show me one example that only looks something up. Don’t change anything.',
         },
         {
           kind: 'list',
@@ -223,7 +223,7 @@ export const connect: Module = {
           title: 'Ask for your first one',
           intro: 'Paste this into your agent. A message on your screen is a safe one to start with.',
           prompt:
-            'Help me set up a hook that shows a message on my screen when you finish a job or need my input. Check which computer system I’m on. Before you change anything, show me the exact lines, tell me which file they go in, and explain each part in plain English. Then tell me how to test it and how to turn it off.',
+            'Help me set up a hook that shows a message on my screen when you finish a job or need my input. Check which computer system I’m on. Before you change anything, show me the exact lines, tell me which file they go in, and explain what each part does. Then tell me how to test it and how to turn it off.',
         },
         {
           kind: 'how',
@@ -271,7 +271,7 @@ export const connect: Module = {
           title: 'Have a hook explained',
           intro: 'Use this before you turn on a hook that somebody else wrote.',
           prompt:
-            'Explain this hook in plain English: [paste]. When does it run, what does it do, and which files or websites does it touch? Point out anything that deletes, sends or downloads something. Don’t run it.',
+            'Explain this hook to me: [paste]. When does it run, what does it do, and which files or websites does it touch? Point out anything that deletes, sends or downloads something. Don’t run it.',
         },
         {
           kind: 'list',

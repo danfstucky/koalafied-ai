@@ -250,7 +250,7 @@ export const skills: Module = {
           kind: 'try',
           title: 'Ask for a review',
           intro: 'Use this after a week with your Skill.',
-          prompt: 'Look at my [name] Skill. Here are two results I liked and one I didn’t: [paste]. What should change in the Skill’s instructions so I get more like the first two? Show me the new version and explain each change in plain English.',
+          prompt: 'Look at my [name] Skill. Here are two results I liked and one I didn’t: [paste]. What should change in the Skill’s instructions so I get more like the first two? Show me the new version and explain why you made each change.',
         },
         {
           kind: 'quiz',
